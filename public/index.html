@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projecto Vacio - A minimal Express.js web application">
+    <title>Projecto Vacio</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Projecto Vacio</h1>
+            <p class="subtitle">A minimal Express.js web application</p>
+        </header>
+
+        <main class="main-content">
+            <section class="card">
+                <h2>Welcome!</h2>
+                <p>This is a production-ready boilerplate project built with:</p>
+                <ul class="tech-stack">
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript (ES6+)</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>Quick Test</h2>
+                <p>Click the button below to test the API connection:</p>
+                <button id="testBtn" class="btn">Test API</button>
+                <div id="apiResponse" class="api-response"></div>
+            </section>
+
+            <section class="card">
+                <h2>Getting Started</h2>
+                <p>To start developing:</p>
+                <ol>
+                    <li>Install dependencies: <code>npm install</code></li>
+                    <li>Copy environment variables: <code>cp .env.example .env</code></li>
+                    <li>Start development server: <code>npm run dev</code></li>
+                    <li>Open your browser and start coding!</li>
+                </ol>
+            </section>
+
+            <section class="card">
+                <h2>Features</h2>
+                <div class="features-grid">
+                    <div class="feature">
+                        <span class="feature-icon">⚡</span>
+                        <h3>Fast</h3>
+                        <p>Optimized Express.js server with compression</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🔒</span>
+                        <h3>Secure</h3>
+                        <p>Security headers with Helmet middleware</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🎨</span>
+                        <h3>Clean</h3>
+                        <p>Modern, responsive UI design</p>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🛠️</span>
+                        <h3>Developer Friendly</h3>
+                        <p>ESLint, Prettier, and hot reload included</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 Projecto Vacio. Built with ❤️ using Express.js</p>
+        </footer>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

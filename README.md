@@ -1,100 +1,104 @@
 # Projecto Vacio
 
-A minimal, production-ready Express.js web application with a clean architecture.
+A minimal, production-ready Express.js web application with HTML, CSS, and JavaScript.
 
-## Description
+## Features
 
-This is a lightweight Node.js web application built with Express.js, featuring a simple and clean structure that can be easily extended for various use cases.
+- ⚡ Express.js server with middleware setup
+- 🎨 Static file serving for HTML, CSS, and JavaScript
+- 🔒 Security headers with Helmet
+- 📦 Compression middleware
+- 🌐 CORS enabled
+- 📝 Request logging with Morgan
+- 🔥 Hot reload with Nodemon (development)
+- ✨ ESLint and Prettier configured
+- 🌍 Environment variable support
 
-## Tech Stack
+## Prerequisites
 
-- **Backend**: Node.js, Express.js
-- **Frontend**: HTML5, CSS3, JavaScript (Vanilla)
-- **Development**: Nodemon, ESLint, Prettier
+- Node.js >= 18.0.0
+- npm >= 9.0.0
+
+## Getting Started
+
+### 1. Install Dependencies
+
+```bash
+npm install
+```
+
+### 2. Environment Setup
+
+Copy the example environment file and configure as needed:
+
+```bash
+cp .env.example .env
+```
+
+### 3. Run the Application
+
+**Development mode (with hot reload):**
+
+```bash
+npm run dev
+```
+
+**Production mode:**
+
+```bash
+npm start
+```
+
+The application will be available at `http://localhost:3000` (or your configured PORT).
+
+## Available Scripts
+
+- `npm start` - Start the production server
+- `npm run dev` - Start the development server with hot reload
+- `npm run lint` - Run ESLint to check code quality
+- `npm run lint:fix` - Run ESLint and automatically fix issues
+- `npm run format` - Format code with Prettier
 
 ## Project Structure
 
 ```
 .
-├── src/
-│   ├── server.js           # Application entry point
-│   ├── routes/             # Route definitions
-│   ├── middleware/         # Custom middleware
-│   ├── controllers/        # Request handlers
-│   ├── public/             # Static assets
-│   │   ├── css/           # Stylesheets
-│   │   ├── js/            # Client-side JavaScript
-│   │   └── images/        # Images and media
-│   └── views/              # HTML templates
-├── .env.example            # Environment variables template
+├── public/                 # Static files (HTML, CSS, JS, images)
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── app.js
+│   └── index.html
+├── src/                    # Server source code
+│   ├── routes/
+│   │   └── index.js
+│   ├── middleware/
+│   │   └── errorHandler.js
+│   ├── config/
+│   │   └── config.js
+│   └── server.js           # Application entry point
+├── .env.example            # Example environment variables
 ├── .eslintrc.json          # ESLint configuration
-├── .prettierrc.json        # Prettier configuration
-├── .gitignore              # Git ignore rules
-├── package.json            # Project dependencies
+├── .prettierrc             # Prettier configuration
+├── .gitignore              # Git ignore file
+├── package.json            # Project dependencies and scripts
 └── README.md               # This file
 ```
 
-## Prerequisites
+## Configuration
 
-- Node.js >= 16.0.0
-- npm >= 8.0.0
+The application can be configured using environment variables. See `.env.example` for available options.
 
-## Setup Instructions
+## Best Practices
 
-1. **Clone or download this project**
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Configure environment variables**
-   ```bash
-   cp .env.example .env
-   ```
-   Edit `.env` file with your configuration settings.
-
-4. **Run the application**
-
-   Development mode (with auto-reload):
-   ```bash
-   npm run dev
-   ```
-
-   Production mode:
-   ```bash
-   npm start
-   ```
-
-5. **Open your browser**
-   Navigate to `http://localhost:3000`
-
-## Available Scripts
-
-- `npm start` - Start the production server
-- `npm run dev` - Start development server with auto-reload
-- `npm run lint` - Check code for linting errors
-- `npm run lint:fix` - Fix linting errors automatically
-- `npm run format` - Format code with Prettier
-
-## Development
-
-### Adding Routes
-
-Create new route files in `src/routes/` and register them in `src/server.js`.
-
-### Adding Static Assets
-
-Place your CSS files in `src/public/css/`, JavaScript files in `src/public/js/`, and images in `src/public/images/`.
-
-### Code Style
-
-This project uses ESLint and Prettier for code quality and formatting. Run `npm run lint:fix` and `npm run format` before committing changes.
+- Environment variables are used for configuration
+- Security headers are set with Helmet
+- GZIP compression is enabled
+- Request logging is implemented
+- Code quality is enforced with ESLint
+- Code formatting is maintained with Prettier
+- Proper error handling middleware is included
 
 ## License
 
 MIT
-
-## Contributing
-
-Feel free to submit issues and enhancement requests!

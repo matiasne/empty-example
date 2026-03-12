@@ -1,12 +1,22 @@
 const express = require('express');
+
 const router = express.Router();
-const path = require('path');
-const { getHome, getAbout } = require('../controllers/pageController');
 
-// Home page
-router.get('/', getHome);
+// Example API route
+router.get('/hello', (req, res) => {
+  res.json({
+    message: 'Hello from Projecto Vacio API!',
+    timestamp: new Date().toISOString(),
+  });
+});
 
-// About page
-router.get('/about', getAbout);
+// Example POST route
+router.post('/echo', (req, res) => {
+  res.json({
+    message: 'Echo endpoint',
+    data: req.body,
+    timestamp: new Date().toISOString(),
+  });
+});
 
 module.exports = router;
