@@ -53,6 +53,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+    // Image Modal Functionality
+  const modal = document.getElementById("imageModal");
+  const modalImg = document.getElementById("img01");
+  const captionText = document.getElementById("caption");
+  const closeBtn = document.getElementsByClassName("close")[0];
+
+  document.querySelectorAll('.image-gallery img').forEach(image => {
+    image.addEventListener('click', function() {
+      modal.style.display = "block";
+      modalImg.src = this.src;
+      captionText.innerHTML = this.alt;
+    });
+  });
+
+  // Close the modal when the close button is clicked
+  if (closeBtn) {
+    closeBtn.addEventListener('click', () => {
+      modal.style.display = "none";
+    });
+  }
+
+  // Close the modal when clicking anywhere outside the image
+  if (modal) {
+    modal.addEventListener('click', (event) => {
+      if (event.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+  }
+
   // Log application info
   console.log('%c Projecto Vacio ', 'background: #3498db; color: white; font-size: 20px; padding: 10px;');
   console.log('Ready to build something amazing!');
