@@ -62,3 +62,26 @@ document.addEventListener('DOMContentLoaded', () => {
 console.log('%c🚀 Projecto Vacio', 'font-size: 20px; font-weight: bold; color: #3498db;');
 console.log('%cWelcome to the developer console!', 'font-size: 14px; color: #2c3e50;');
 console.log('%cCheck out the API at /api/status', 'font-size: 12px; color: #6c757d;');
+
+// Theme Switcher
+document.addEventListener('DOMContentLoaded', () => {
+  const themeSwitch = document.getElementById('checkbox');
+  const currentTheme = localStorage.getItem('theme');
+
+  if (currentTheme) {
+    document.body.setAttribute('data-theme', currentTheme);
+    if (currentTheme === 'dark') {
+      themeSwitch.checked = true;
+    }
+  }
+
+  themeSwitch.addEventListener('change', (e) => {
+    if (e.target.checked) {
+      document.body.setAttribute('data-theme', 'dark');
+      localStorage.setItem('theme', 'dark');
+    } else {
+      document.body.removeAttribute('data-theme');
+      localStorage.setItem('theme', 'light');
+    }
+  });
+});
